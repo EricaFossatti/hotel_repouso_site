@@ -1,0 +1,26 @@
+{
+  "reservas": [
+    {
+      "nome": "Bernardo",
+      "email": "bernardo@gmail",
+      "dataEntrada": "2026-11-02",
+      "dataSaida": "2026-11-04",
+      "observacoes": "",
+      "adultos": 1,
+      "criancas": 0,
+      "dataSolicitacao": "2026-07-05T18:17:22.389Z",
+      "id": "6bIta_4KRUc"
+    },
+    {
+      "nome": "Daniela",
+      "email": "daniela@gmail",
+      "dataEntrada": "2026-09-17",
+      "dataSaida": "2026-09-20",
+      "observacoes": "Tenho um cachorro porte pequeno ",
+      "adultos": 2,
+      "criancas": 2,
+      "dataSolicitacao": "2026-07-05T18:27:56.943Z",
+      "id": "l3-VovcS7cM"
+    }
+  ]
+}

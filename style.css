@@ -135,3 +135,9 @@ input[type="number"] {
   background-color: var(--cor-primaria-escura);
   color: #fff;
 }
+
+/* ===== Footer ===== */
+.footer-custom {
+  background-color: var(--cor-primaria);
+  color: #f1f1f1;
+}
